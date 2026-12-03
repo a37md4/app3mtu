@@ -1,0 +1,32 @@
+{
+  "id": "./smart-teacher-pro",
+  "name": "منظومة المدرس الذكي Pro",
+  "short_name": "المدرس الذكي",
+  "description": "منظومة محلية لإدارة الطلبة والصفوف والحضور والدرجات والتقارير المدرسية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./smart_teacher_pro_customer_pwa.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#f4f7fb",
+  "theme_color": "#eaf1f7",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
